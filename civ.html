@@ -106,17 +106,17 @@ return Math.floor(Math.random()*(max-min+1))+min
 }
 
 function generateRandom(){
-const maps = [16,17,18,21,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48]
-const pools = ["非洲大洋洲","美洲","西北欧","中东欧","中东","东亚"]
+const maps = [21]
+const pools = ["中东欧","中东"]
 
-const team = random(1,2)
+const team = 2
 const map = maps[Math.floor(Math.random() * maps.length)]
 const pool1 = pools[Math.floor(Math.random()*pools.length)]
 const remainingPools = pools.filter(p =>p !== pool1)
 const pool2 = remainingPools[Math.floor(Math.random()*remainingPools.length)]
 
-const banA = random(1,6)
-const banB = random(1,6)
+const banA = 6
+const banB = 6
 
 const ban = banA + banB
 
