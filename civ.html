@@ -106,8 +106,8 @@ return Math.floor(Math.random()*(max-min+1))+min
 }
 
 function generateRandom(){
-const maps = [21]
-const pools = ["中东欧","中东"]
+const maps = [33]
+const pools = ["西北欧","东亚"]
 
 const team = 2
 const map = maps[Math.floor(Math.random() * maps.length)]
@@ -115,8 +115,8 @@ const pool1 = pools[Math.floor(Math.random()*pools.length)]
 const remainingPools = pools.filter(p =>p !== pool1)
 const pool2 = remainingPools[Math.floor(Math.random()*remainingPools.length)]
 
-const banA = 6
-const banB = 6
+const banA = 2
+const banB = 4
 
 const ban = banA + banB
 
